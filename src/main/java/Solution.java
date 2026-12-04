@@ -9,10 +9,12 @@ public class Solution {
     public String everyOtherChar(String str) {
         String newStr = "";
         for (int i = 0; i < str.length(); i += 2){
-            if((str.substring(i,i+1)).equals("")){
-                i++;}
-            newStr += str.substring(i,i+1);
+            if((str.substring(i,i+1)).equals(" "))
+                { }
+            else {
+                newStr += str.substring(i,i+1);
         }
+    }
         return newStr;
     }
 
@@ -39,12 +41,11 @@ public class Solution {
 
     public String rightTriangle(int rows, String symbol) {
         String tri = "";
-        int length = 1;
         for (int i = 0; i < rows; i++){
-            for(int m = length; m > 0; m--){
+            for(int m = 0; m < i + 1; m++){
             tri += symbol;
-            length++;
-        }
+         }
+    
             tri += "\n";
         }
         return tri;
