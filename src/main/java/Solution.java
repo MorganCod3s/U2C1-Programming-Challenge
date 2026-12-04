@@ -59,6 +59,6 @@ public static void main(String[] args) {
     System.out.println(s.halvingSteps(-3));
     System.out.println(s.factorial(3));   // returns 120.0   (5 * 4 * 3 * 2 * 1)
     System.out.println(s.factorial(0));   // returns 1.0
-    System.out.print(s.rightTriangle(3, "*"));          // should print a triangle
+    System.out.print(s.rightTriangle(3, "*"));   // should print a triangle ;-
 }
 }
