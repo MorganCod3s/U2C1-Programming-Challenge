@@ -39,9 +39,9 @@ public class Solution {
 
     public String rightTriangle(int rows, String symbol) {
         String tri = "";
-        int length = 0;
+        int length = 1;
         for (int i = 0; i < rows; i++){
-            for(int m = length; m >= 0; m--){
+            for(int m = length; m > 0; m--){
             tri += symbol;
             length++;
         }
